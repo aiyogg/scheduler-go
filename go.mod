@@ -1,6 +1,6 @@
 module github.com/aiyogg/scheduler-go
 
-go 1.21.4
+go 1.25.0
 
 require (
 	github.com/aiyogg/workweixin-go v0.1.2
@@ -20,6 +20,6 @@ require (
 	github.com/spf13/pflag v1.0.3 // indirect
 	github.com/stretchr/testify v1.3.0 // indirect
 	golang.org/x/sys v0.0.0-20220731174439-a90be440212d // indirect
-	golang.org/x/text v0.3.2 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v2 v2.2.2 // indirect
 )
